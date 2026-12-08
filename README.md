@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/thigontp">
+  <a href="https://github.com/thigoins">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=640&lines=%3E+Hi%2C+I'm+Thiago+%F0%9F%91%8B;%3E+Cybersecurity+student+%7C+SOC+%2F+Blue+Team;%3E+Triaging+alerts.+Hunting+false+positives.;%3E+Learning+in+public+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG"/>
   </a>
 </p>
@@ -12,8 +12,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/thiago-freire-ti/"><img src="https://img.shields.io/badge/LinkedIn-Thiago%20Freire-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.instagram.com/thigo__f/"><img src="https://img.shields.io/badge/Instagram-%40thigo__f-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://github.com/thigontp"><img src="https://img.shields.io/badge/GitHub-%40thigontp-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=thigontp&style=for-the-badge&color=00ff9c&label=PROFILE+VIEWS" alt="profile views"/>
+  <a href="https://github.com/thigoins"><img src="https://img.shields.io/badge/GitHub-%40thigoins-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=thigoins&style=for-the-badge&color=00ff9c&label=PROFILE+VIEWS" alt="profile views"/>
 </p>
 
 ---
@@ -165,7 +165,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=thigontp&theme=dark&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=thigoins&theme=dark&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
